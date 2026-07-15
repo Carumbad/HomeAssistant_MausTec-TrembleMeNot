@@ -8,9 +8,9 @@
   "codeowners": ["@Carumbad"],
   "config_flow": true,
   "dependencies": ["bluetooth"],
-  "documentation": "https://github.com/Carumbad/ha-maustec-mercury",
+  "documentation": "https://github.com/Carumbad/HomeAssistant_MausTec-TrembleMeNot",
   "integration_type": "device",
   "iot_class": "local_push",
-  "issue_tracker": "https://github.com/Carumbad/ha-maustec-mercury/issues",
+  "issue_tracker": "https://github.com/Carumbad/HomeAssistant_MausTec-TrembleMeNot/issues",
   "version": "0.1.0"
 }

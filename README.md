@@ -4,9 +4,9 @@
 
 # Maus-Tec Mercury BLE for Home Assistant
 
-[![HACS validation](https://github.com/Carumbad/ha-maustec-mercury/actions/workflows/validate.yml/badge.svg)](https://github.com/Carumbad/ha-maustec-mercury/actions/workflows/validate.yml)
-[![Hassfest](https://github.com/Carumbad/ha-maustec-mercury/actions/workflows/hassfest.yml/badge.svg)](https://github.com/Carumbad/ha-maustec-mercury/actions/workflows/hassfest.yml)
-[![GitHub release](https://img.shields.io/github/v/release/Carumbad/ha-maustec-mercury)](https://github.com/Carumbad/ha-maustec-mercury/releases)
+[![HACS validation](https://github.com/Carumbad/HomeAssistant_MausTec-TrembleMeNot/actions/workflows/validate.yml/badge.svg)](https://github.com/Carumbad/HomeAssistant_MausTec-TrembleMeNot/actions/workflows/validate.yml)
+[![Hassfest](https://github.com/Carumbad/HomeAssistant_MausTec-TrembleMeNot/actions/workflows/hassfest.yml/badge.svg)](https://github.com/Carumbad/HomeAssistant_MausTec-TrembleMeNot/actions/workflows/hassfest.yml)
+[![GitHub release](https://img.shields.io/github/v/release/Carumbad/HomeAssistant_MausTec-TrembleMeNot)](https://github.com/Carumbad/HomeAssistant_MausTec-TrembleMeNot/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A native Home Assistant custom integration for Maus-Tec Mercury controller boards,
@@ -28,7 +28,7 @@ and works through Home Assistant's local adapters or stock ESPHome Bluetooth pro
 
 1. Open HACS in Home Assistant.
 2. Open the menu and choose **Custom repositories**.
-3. Add `https://github.com/Carumbad/ha-maustec-mercury` as an **Integration**.
+3. Add `https://github.com/Carumbad/HomeAssistant_MausTec-TrembleMeNot` as an **Integration**.
 4. Install **Maus-Tec Mercury BLE** and restart Home Assistant.
 5. Power on the controller and open **Settings → Devices & services**. Confirm the
    discovered controller or select **Add integration → Maus-Tec Mercury BLE**.
@@ -85,7 +85,7 @@ depend on the capabilities reported by the installed firmware.
 ## Contributing
 
 Bug reports and protocol observations are welcome in the
-[issue tracker](https://github.com/Carumbad/ha-maustec-mercury/issues). Include the Home
+[issue tracker](https://github.com/Carumbad/HomeAssistant_MausTec-TrembleMeNot/issues). Include the Home
 Assistant version, controller name, firmware capstring, and relevant debug logs. Do not
 include Bluetooth addresses or other private identifiers unless necessary.
 
