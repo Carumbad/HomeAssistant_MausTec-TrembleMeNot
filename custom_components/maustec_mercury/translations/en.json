@@ -1,0 +1,41 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "This controller is already configured.",
+      "no_devices_found": "No connectable Maus-Tec Mercury controller was found."
+    },
+    "step": {
+      "bluetooth_confirm": {
+        "description": "Set up {name}?",
+        "title": "Maus-Tec Mercury controller found"
+      },
+      "user": {
+        "data": {"address": "Controller"},
+        "description": "Select a nearby Maus-Tec Mercury controller."
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "fault": {"name": "Fault"},
+      "running": {"name": "Running"},
+      "seek_active": {"name": "Pressure hold active"},
+      "stop_requested": {"name": "Stop requested"}
+    },
+    "button": {
+      "air_close": {"name": "Close air valves"},
+      "air_in": {"name": "Air in"},
+      "air_out": {"name": "Air out"},
+      "emergency_stop": {"name": "Emergency stop"},
+      "soft_stop": {"name": "Soft stop"}
+    },
+    "number": {"speed": {"name": "Speed"}},
+    "sensor": {
+      "pressure": {"name": "Pressure"},
+      "pressure_target": {"name": "Pressure target"},
+      "speed_readback": {"name": "Speed readback"},
+      "stroke_length": {"name": "Stroke pressure range"},
+      "stroke_mean": {"name": "Stroke mean pressure"}
+    }
+  }
+}
