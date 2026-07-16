@@ -2,16 +2,16 @@
   "config": {
     "abort": {
       "already_configured": "This controller is already configured.",
-      "no_devices_found": "No connectable Maus-Tec Mercury controller was found."
+      "no_devices_found": "No connectable Maus-Tec TrembleMeNot was found."
     },
     "step": {
       "bluetooth_confirm": {
         "description": "Set up {name}?",
-        "title": "Maus-Tec Mercury controller found"
+        "title": "Maus-Tec TrembleMeNot found"
       },
       "user": {
         "data": {"address": "Controller"},
-        "description": "Select a nearby Maus-Tec Mercury controller."
+        "description": "Select a nearby Maus-Tec TrembleMeNot."
       }
     }
   },

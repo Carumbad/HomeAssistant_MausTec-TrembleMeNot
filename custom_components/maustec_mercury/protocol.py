@@ -1,4 +1,4 @@
-"""Pure protocol helpers for Maus-Tec Mercury controllers."""
+"""Pure protocol helpers for Maus-Tec TrembleMeNot controllers."""
 
 from __future__ import annotations
 

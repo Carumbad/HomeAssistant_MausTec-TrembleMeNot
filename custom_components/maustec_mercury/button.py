@@ -1,4 +1,4 @@
-"""Safety and air controls for Maus-Tec Mercury BLE."""
+"""Safety and air controls for Maus-Tec TrembleMeNot."""
 
 from __future__ import annotations
 

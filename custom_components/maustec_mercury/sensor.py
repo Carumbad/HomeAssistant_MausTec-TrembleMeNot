@@ -1,4 +1,4 @@
-"""Telemetry sensors for Maus-Tec Mercury BLE."""
+"""Telemetry sensors for Maus-Tec TrembleMeNot."""
 
 from __future__ import annotations
 

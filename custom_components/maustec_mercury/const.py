@@ -1,4 +1,4 @@
-"""Constants for Maus-Tec Mercury BLE."""
+"""Constants for Maus-Tec TrembleMeNot."""
 
 from __future__ import annotations
 

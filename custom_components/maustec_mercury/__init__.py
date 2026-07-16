@@ -1,4 +1,4 @@
-"""Maus-Tec Mercury BLE integration."""
+"""Maus-Tec TrembleMeNot integration."""
 
 from __future__ import annotations
 

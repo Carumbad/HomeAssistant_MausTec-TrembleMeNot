@@ -1,4 +1,4 @@
-"""Speed control for Maus-Tec Mercury BLE."""
+"""Speed control for Maus-Tec TrembleMeNot."""
 
 from __future__ import annotations
 

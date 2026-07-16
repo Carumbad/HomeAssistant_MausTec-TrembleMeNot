@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a problem with the Maus-Tec Mercury BLE integration
+description: Report a problem with the Maus-Tec TrembleMeNot integration
 title: "[Bug]: "
 labels: [bug]
 body:

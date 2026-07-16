@@ -1,6 +1,6 @@
 {
   "domain": "maustec_mercury",
-  "name": "Maus-Tec Mercury BLE",
+  "name": "Maus-Tec TrembleMeNot",
   "bluetooth": [
     {"connectable": true, "local_name": "Mercury*"},
     {"connectable": true, "service_uuid": "9e509237-9609-4bd8-aec1-1fabe37efd39"}
@@ -12,5 +12,5 @@
   "integration_type": "device",
   "iot_class": "local_push",
   "issue_tracker": "https://github.com/Carumbad/HomeAssistant_MausTec-TrembleMeNot/issues",
-  "version": "0.1.0"
+  "version": "0.1.1"
 }

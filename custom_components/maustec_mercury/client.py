@@ -1,4 +1,4 @@
-"""BLE client and connection lifecycle for Maus-Tec Mercury controllers."""
+"""BLE client and connection lifecycle for Maus-Tec TrembleMeNot controllers."""
 
 from __future__ import annotations
 
@@ -24,7 +24,7 @@ _LOGGER = logging.getLogger(__name__)
 
 
 class MercuryConnectionError(Exception):
-    """Raised when the Mercury controller cannot be reached."""
+    """Raised when the TrembleMeNot controller cannot be reached."""
 
 
 class MercuryCommandError(Exception):

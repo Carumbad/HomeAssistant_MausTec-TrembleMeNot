@@ -1,4 +1,4 @@
-"""Base entity for Maus-Tec Mercury BLE."""
+"""Base entity for Maus-Tec TrembleMeNot."""
 
 from __future__ import annotations
 
@@ -22,7 +22,7 @@ class MercuryEntity(Entity):
             identifiers={(DOMAIN, entry.unique_id or entry.data["address"])},
             name=entry.title,
             manufacturer="Maus-Tec Electronics",
-            model="Mercury / Tremble-Me-Not",
+            model="TrembleMeNot",
         )
 
     @property

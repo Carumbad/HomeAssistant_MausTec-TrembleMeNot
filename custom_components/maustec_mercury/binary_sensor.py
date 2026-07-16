@@ -1,4 +1,4 @@
-"""State flags for Maus-Tec Mercury BLE."""
+"""State flags for Maus-Tec TrembleMeNot."""
 
 from __future__ import annotations
 

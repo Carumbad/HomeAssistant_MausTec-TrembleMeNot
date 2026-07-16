@@ -1,4 +1,4 @@
-"""Config flow for Maus-Tec Mercury BLE."""
+"""Config flow for Maus-Tec TrembleMeNot."""
 
 from __future__ import annotations
 
