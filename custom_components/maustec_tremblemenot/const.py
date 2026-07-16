@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-DOMAIN = "maustec_mercury"
+DOMAIN = "maustec_tremblemenot"
 PLATFORMS = ["binary_sensor", "button", "number", "sensor"]
 
 CONF_ADDRESS = "address"

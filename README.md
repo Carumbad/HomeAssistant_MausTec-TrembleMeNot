@@ -35,9 +35,16 @@ and works through Home Assistant's local adapters or stock ESPHome Bluetooth pro
 
 ## Manual installation
 
-Copy `custom_components/maustec_mercury` into the same path under your Home Assistant
+Copy `custom_components/maustec_tremblemenot` into the same path under your Home Assistant
 configuration directory, restart Home Assistant, then add **Maus-Tec TrembleMeNot** from
 Settings → Devices & services.
+
+### Upgrading from 0.1.x
+
+Version 0.2.0 changes the integration domain from `maustec_mercury` to
+`maustec_tremblemenot`. Home Assistant cannot migrate config entries between domains.
+Remove the old orphaned entry, restart Home Assistant, and add **Maus-Tec TrembleMeNot**
+again. Existing automations may need their entity IDs updated.
 
 Keep the official controller or remote available during initial testing. Test with the
 machine unloaded before using any automation.

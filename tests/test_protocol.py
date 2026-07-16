@@ -7,7 +7,9 @@ import struct
 import sys
 from pathlib import Path
 
-MODULE_PATH = Path(__file__).parents[1] / "custom_components/maustec_mercury/protocol.py"
+MODULE_PATH = (
+    Path(__file__).parents[1] / "custom_components/maustec_tremblemenot/protocol.py"
+)
 SPEC = importlib.util.spec_from_file_location("maustec_protocol", MODULE_PATH)
 assert SPEC and SPEC.loader
 PROTOCOL = importlib.util.module_from_spec(SPEC)
